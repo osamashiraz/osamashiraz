@@ -1,0 +1,90 @@
+<img src="assets/photo.jpg" align="right" width="150" alt="Portrait of Osama Shiraz Shah">
+
+## Osama Shiraz Shah, PhD
+
+### Multi-omics and AI for human disease
+
+I turn genomic, single-cell and spatial data into evidence about disease: which alterations recur, how closely models match patients' tumours, and which cells and states change as disease advances. My peer-reviewed papers centre on pancreatic and breast cancer. In industry, my projects focused on disease genetics and target prioritisation for immune and metabolic disease.
+
+Senior Bioinformatics Scientist, University of Nebraska Medical Center · PhD, Integrative Systems Biology, University of Pittsburgh · 16 peer-reviewed papers (3 first author, incl. *PNAS*)
+
+I work in interdisciplinary teams with experimental scientists, physicians and physician-scientists, and pathologists, and I mentor students and build tools so non-computational colleagues can use the results.
+
+**[Portfolio →](https://osamashiraz.github.io)** &nbsp;·&nbsp; [Publications](https://pubmed.ncbi.nlm.nih.gov/?term=Shah+OS%5BAuthor%5D+AND+%28Oesterreich+S%5BAuthor%5D+OR+Lee+AV%5BAuthor%5D+OR+Chaudhary+SU%5BAuthor%5D+OR+Hollingsworth+MA%5BAuthor%5D%29&sort=date) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?user=zGxmpxgAAAAJ&hl=en) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/osamashirazshah/)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Schematic in grey with one blue accent. Disease in patients branches to patient tissue (a tissue section with a lesion) and preclinical models (cell line, organoid, PDX). Both feed multi-omics (DNA, RNA, DNA methylation and protein tracks) and single-cell and spatial analysis (segmented tissue with a niche, an embedding with a rare state). Both lead to precision medicine: response curves split by a candidate biomarker. It shows no data.">
+</picture>
+
+### Research themes
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/genomics-dark.svg"><img src="assets/genomics-light.svg" width="100%" alt="Gene track with grey variant lollipops; one tall blue lollipop is an alteration tiered as actionable, and a dashed arc marks a structural variant."></picture>
+<b>Cancer genomics &amp; precision oncology</b><br>
+<sub>Somatic profiling, structural variants and fusions, actionable tiering, public cohorts. MammaSeq (<i>Clin Breast Cancer</i> 2021, first author).</sub>
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/models-dark.svg"><img src="assets/models-light.svg" width="100%" alt="A patient tumour in blue is compared by molecular concordance with a cell line, an organoid and a patient-derived xenograft."></picture>
+<b>Disease models &amp; multi-omics</b><br>
+<sub>Credentialing cell lines and PDX against patient tumours with DNA, RNA, methylation and RPPA. ILC Cell Line Encyclopedia (first author); <i>Dis Model Mech</i> 2026.</sub>
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/spatial-dark.svg"><img src="assets/spatial-light.svg" width="100%" alt="Packed tissue cells with an inferred niche marked in blue, beside a column of dissociated single cells."></picture>
+<b>Single-cell &amp; spatial tissue biology</b><br>
+<sub>Single-cell and spatial pipelines and QC, platform benchmarking, cell states, inferred tumour–immune communication. <i>PNAS</i> 2024 (first author); <i>Cancer Lett</i> 2024, 2026.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/progression-dark.svg"><img src="assets/progression-light.svg" width="100%" alt="Cell groups along a timeline from normal tissue to precursor, primary tumour, therapy and relapse, with a branch to metastasis; a blue cell state is rare early and more common after therapy and in the metastasis."></picture>
+<b>Progression, metastasis &amp; resistance</b><br>
+<sub>Precursor to tumour, primary to metastasis, treatment to relapse. Ovarian metastasis (preprint, shared first author); RET, FGFR4, cAMP/PKA/CREB.</sub>
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg"><img src="assets/systems-light.svg" width="100%" alt="A Waddington-style landscape: a ball rolls into a valley marked as an attractor, a stable state, next to a small gene network."></picture>
+<b>Systems biology &amp; cell fate</b><br>
+<sub>Boolean network attractors and multi-scale cancer simulation. ATLANTIS (<i>Sci Rep</i> 2018, first author); TISON (<i>J Mol Biol</i> 2026).</sub>
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/targets-dark.svg"><img src="assets/targets-light.svg" width="100%" alt="Genome-wide signals pass through a model into a ranked list of candidates, the top one in blue."></picture>
+<b>AI &amp; target prioritisation</b><br>
+<sub>Drug-target prediction models, genetics-led prioritisation, and agentic AI pipelines for analysis and teaching tools. Agentic AI certificate, Johns Hopkins University (in progress).</sub>
+</td>
+</tr>
+</table>
+
+### Selected repositories
+
+| Project | What it shows |
+|:--|:--|
+| **[pancreas-atlas](https://github.com/osamashiraz/pancreas-atlas)** · [live](https://osamashiraz.github.io/pancreas-atlas/) | Open learning tool from the normal pancreas to PDA: mechanism figures, H&E micrographs and a 3D organ-to-cell model, built with agentic AI pipelines. |
+| **[cnmfgpu](https://github.com/osamashiraz/cnmfgpu)** | Consensus NMF on the GPU (CUDA, Apple silicon or CPU) for gene programs in single-cell and spatial data; outputs match original cNMF. |
+| **[mDLC_Spatial_Analysis_2023](https://github.com/osamashiraz/mDLC_Spatial_Analysis_2023)** | Region-level spatial profiling of mixed ductal-lobular breast cancer. *PNAS* 2024, first author. |
+| **[ILC_CellLine_Encyclopedia](https://github.com/osamashiraz/ILC_CellLine_Encyclopedia)** | Multi-omic profiles of lobular breast cancer cell lines, compared with patient tumours. First author. |
+| **[2025_ILC_PDX_Multiomics](https://github.com/osamashiraz/2025_ILC_PDX_Multiomics)** | Credentialing patient-derived xenografts of lobular breast cancer. *Dis Model Mech* 2026. |
+| **[TolerogenicDCpaper_2024](https://github.com/osamashiraz/TolerogenicDCpaper_2024)** | scRNA-seq of human spleens: IDO-1⁺ tolerogenic dendritic cells in pancreatic cancer. *Cancer Lett* 2024. |
+| **[Turkish-BC-Study](https://github.com/osamashiraz/Turkish-BC-Study)** | Targeted sequencing of stage IV breast cancer with MammaSeq. *Clin Breast Cancer* 2021, first author. |
+| **[ATLANTIS](https://github.com/osamashiraz/ATLANTIS)** | Attractor landscape toolbox for Boolean network models. *Sci Rep* 2018, first author. |
+
+<details>
+<summary>More analysis repositories</summary>
+
+- [BRCA_Ovarian_Met](https://github.com/osamashiraz/BRCA_Ovarian_Met): breast cancer ovarian metastases and GPCR pathways
+- [WCRC25_Study_Analysis](https://github.com/osamashiraz/WCRC25_Study_Analysis): a luminal lobular breast cancer cell line model
+- [RET_Project_Analysis](https://github.com/osamashiraz/RET_Project_Analysis): RET activity in breast cancer cell lines
+- [BRCA_MethylShiny](https://github.com/osamashiraz/BRCA_MethylShiny): Shiny app for TCGA breast cancer methylation
+- [GEO_Data_Download_Pipeline](https://github.com/osamashiraz/GEO_Data_Download_Pipeline): fetching public GEO datasets
+
+</details>
+
+### Toolbox
+
+**Single-cell & spatial** &nbsp; Seurat · scverse · scVI · Harmony · Azimuth · SingleR · LIANA · decoupler · Monocle · CytoTRACE · CellRank · NMF · Xenium · Visium HD · CosMx · GeoMx · Chromium<br>
+**Genomics** &nbsp; WES/WGS · SNP arrays · targeted panels · structural variants and fusions · optical genome mapping · GWAS and fine-mapping · DNA methylation<br>
+**Imaging** &nbsp; Cellpose · Baysor · Proseg · QuPath · Napari<br>
+**Engineering & AI** &nbsp; Python · R · Bash · R/Shiny · Nextflow · Docker/Singularity · Slurm · AWS · fine-tuned deep learning · agentic pipelines · Claude Code
+
+<p align="center"><sub>Figures on this page are schematic drawings; they show no data. &nbsp;·&nbsp; <a href="https://osamashiraz.github.io">osamashiraz.github.io</a></sub></p>
