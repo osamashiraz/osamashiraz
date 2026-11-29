@@ -1,3 +1,5 @@
+<img src="assets/photo.jpg" align="right" width="150" alt="Portrait of Osama Shiraz Shah">
+
 ## Osama Shiraz Shah, PhD
 
 ### Multi-omics and AI for human disease
@@ -56,10 +58,14 @@ I work in interdisciplinary teams with experimental scientists, physicians and p
 
 ### Selected repositories
 
+**[Spatial Omics Toolkit](https://osamashiraz.github.io/spatial-omics-toolkit/)**: my open tools for single-cell and spatial omics on one page (cnmfgpu, histology_align, qupath-roi-exporter).
+
 | Project | What it shows |
 |:--|:--|
 | **[pancreas-atlas](https://github.com/osamashiraz/pancreas-atlas)** · [live](https://osamashiraz.github.io/pancreas-atlas/) | Open learning tool from the normal pancreas to PDA: mechanism figures, H&E micrographs and a 3D organ-to-cell model, built with agentic AI pipelines. |
 | **[cnmfgpu](https://github.com/osamashiraz/cnmfgpu)** | Consensus NMF on the GPU (CUDA, Apple silicon or CPU) for gene programs in single-cell and spatial data; outputs match original cNMF. |
+| **[histology_align](https://github.com/osamashiraz/histology_align)** | Aligns H&E and IF images (same or neighbouring section) to the DAPI image of a Xenium run, with a QC grade per fit; transforms for Xenium Explorer and QuPath. Benchmarked on public 10x data. |
+| **[qupath-roi-exporter](https://github.com/osamashiraz/qupath-roi-exporter)** | QuPath command-line tool that exports annotated ROIs from whole-slide H&E or stained images at chosen magnifications, with outlines and scale bars, for publication figures. |
 | **[mDLC_Spatial_Analysis_2023](https://github.com/osamashiraz/mDLC_Spatial_Analysis_2023)** | Region-level spatial profiling of mixed ductal-lobular breast cancer. *PNAS* 2024, first author. |
 | **[ILC_CellLine_Encyclopedia](https://github.com/osamashiraz/ILC_CellLine_Encyclopedia)** | Multi-omic profiles of lobular breast cancer cell lines, compared with patient tumours. First author. |
 | **[2025_ILC_PDX_Multiomics](https://github.com/osamashiraz/2025_ILC_PDX_Multiomics)** | Credentialing patient-derived xenografts of lobular breast cancer. *Dis Model Mech* 2026. |
