@@ -2,13 +2,13 @@
 
 ## Osama Shiraz Shah, PhD
 
-### Multi-omics and AI for human disease
+### Single-cell and spatial multi-omics for tumor biology, immunology and disease
 
-I turn genomic, single-cell and spatial data into evidence about disease: which alterations recur, how closely models match patients' tumours, and which cells and states change as disease advances. My peer-reviewed papers centre on pancreatic and breast cancer. In industry, my projects focused on disease genetics and target prioritisation for immune and metabolic disease.
+I analyze single-cell, spatial and genomic data to understand how tumors progress, how they shape the immune microenvironment, and how they respond to therapy. My published work centers on pancreatic and breast cancer. In industry, I worked on disease genetics and target prioritization for immune and metabolic disease.
 
 Senior Bioinformatics Scientist, University of Nebraska Medical Center · PhD, Integrative Systems Biology, University of Pittsburgh · 16 peer-reviewed papers (3 first author, incl. *PNAS*)
 
-I work in interdisciplinary teams with experimental scientists, physicians and physician-scientists, and pathologists, and I mentor students and build tools so non-computational colleagues can use the results.
+I join projects at the design stage (platform and panel, experimental unit, controls, batch layout) and stay through interpretation with bench scientists, physicians and pathologists. I use Claude Code to work faster and treat its output as a draft: released tools are checked against a reference implementation, tested in CI, reviewed before release and archived with Zenodo DOIs.
 
 **[Portfolio →](https://osamashiraz.github.io)** &nbsp;·&nbsp; [Publications](https://pubmed.ncbi.nlm.nih.gov/?term=Shah+OS%5BAuthor%5D+AND+%28Oesterreich+S%5BAuthor%5D+OR+Lee+AV%5BAuthor%5D+OR+Chaudhary+SU%5BAuthor%5D+OR+Hollingsworth+MA%5BAuthor%5D%29&sort=date) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?user=zGxmpxgAAAAJ&hl=en) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/osamashirazshah/)
 
@@ -22,26 +22,26 @@ I work in interdisciplinary teams with experimental scientists, physicians and p
 <table>
 <tr>
 <td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/spatial-dark.svg"><img src="assets/spatial-light.svg" width="100%" alt="Packed tissue cells with an inferred niche marked in blue, beside a column of dissociated single cells."></picture>
+<b>Single-cell &amp; spatial tissue biology</b><br>
+<sub>Single-cell and spatial platforms, pipelines and QC; cell states and gene programs; inferred tumor–immune communication. <i>PNAS</i> 2024 (first author); <i>Cancer Lett</i> 2024, 2026.</sub>
+</td>
+<td width="33%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/genomics-dark.svg"><img src="assets/genomics-light.svg" width="100%" alt="Gene track with grey variant lollipops; one tall blue lollipop is an alteration tiered as actionable, and a dashed arc marks a structural variant."></picture>
 <b>Cancer genomics &amp; precision oncology</b><br>
 <sub>Somatic profiling, structural variants and fusions, actionable tiering, public cohorts. MammaSeq (<i>Clin Breast Cancer</i> 2021, first author).</sub>
 </td>
 <td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/models-dark.svg"><img src="assets/models-light.svg" width="100%" alt="A patient tumour in blue is compared by molecular concordance with a cell line, an organoid and a patient-derived xenograft."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/models-dark.svg"><img src="assets/models-light.svg" width="100%" alt="A patient tumor in blue is compared by molecular concordance with a cell line, an organoid and a patient-derived xenograft."></picture>
 <b>Disease models &amp; multi-omics</b><br>
-<sub>Credentialing cell lines and PDX against patient tumours with DNA, RNA, methylation and RPPA. ILC Cell Line Encyclopedia (first author); <i>Dis Model Mech</i> 2026.</sub>
-</td>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/spatial-dark.svg"><img src="assets/spatial-light.svg" width="100%" alt="Packed tissue cells with an inferred niche marked in blue, beside a column of dissociated single cells."></picture>
-<b>Single-cell &amp; spatial tissue biology</b><br>
-<sub>Single-cell and spatial pipelines and QC, platform benchmarking, cell states, inferred tumour–immune communication. <i>PNAS</i> 2024 (first author); <i>Cancer Lett</i> 2024, 2026.</sub>
+<sub>Credentialing cell lines and PDX against patient tumors with DNA, RNA, methylation and RPPA. ILC Cell Line Encyclopedia (first author); <i>Dis Model Mech</i> 2026.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/progression-dark.svg"><img src="assets/progression-light.svg" width="100%" alt="Cell groups along a timeline from normal tissue to precursor, primary tumour, therapy and relapse, with a branch to metastasis; a blue cell state is rare early and more common after therapy and in the metastasis."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/progression-dark.svg"><img src="assets/progression-light.svg" width="100%" alt="Cell groups along a timeline from normal tissue to precursor, primary tumor, therapy and relapse, with a branch to metastasis; a blue cell state is rare early and more common after therapy and in the metastasis."></picture>
 <b>Progression, metastasis &amp; resistance</b><br>
-<sub>Precursor to tumour, primary to metastasis, treatment to relapse. Ovarian metastasis (preprint, shared first author); RET, FGFR4, cAMP/PKA/CREB.</sub>
+<sub>Precursor to tumor, primary to metastasis, treatment to relapse. Ovarian metastasis (preprint, shared first author); RET, FGFR4, cAMP/PKA/CREB.</sub>
 </td>
 <td width="33%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg"><img src="assets/systems-light.svg" width="100%" alt="A Waddington-style landscape: a ball rolls into a valley marked as an attractor, a stable state, next to a small gene network."></picture>
@@ -50,8 +50,8 @@ I work in interdisciplinary teams with experimental scientists, physicians and p
 </td>
 <td width="33%" valign="top">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/targets-dark.svg"><img src="assets/targets-light.svg" width="100%" alt="Genome-wide signals pass through a model into a ranked list of candidates, the top one in blue."></picture>
-<b>AI &amp; target prioritisation</b><br>
-<sub>Drug-target prediction models, genetics-led prioritisation, and agentic AI pipelines for analysis and teaching tools. Agentic AI certificate, Johns Hopkins University (in progress).</sub>
+<b>AI &amp; target prioritization</b><br>
+<sub>Drug-target prediction models, genetics-led prioritization, and agentic AI pipelines for analysis and teaching tools. Agentic AI certificate, Johns Hopkins University (in progress).</sub>
 </td>
 </tr>
 </table>
@@ -64,10 +64,10 @@ I work in interdisciplinary teams with experimental scientists, physicians and p
 |:--|:--|
 | **[pancreas-atlas](https://github.com/osamashiraz/pancreas-atlas)** · [live](https://osamashiraz.github.io/pancreas-atlas/) | Open learning tool from the normal pancreas to PDA: mechanism figures, H&E micrographs and a 3D organ-to-cell model, built with agentic AI pipelines. |
 | **[cnmfgpu](https://github.com/osamashiraz/cnmfgpu)** | Consensus NMF on the GPU (CUDA, Apple silicon or CPU) for gene programs in single-cell and spatial data; outputs match original cNMF. |
-| **[histology_align](https://github.com/osamashiraz/histology_align)** | Aligns H&E and IF images (same or neighbouring section) to the DAPI image of a Xenium run, with a QC grade per fit; transforms for Xenium Explorer and QuPath. Benchmarked on public 10x data. |
+| **[histology_align](https://github.com/osamashiraz/histology_align)** | Aligns H&E and IF images (same or neighboring section) to the DAPI image of a Xenium run, with a QC grade per fit; transforms for Xenium Explorer and QuPath. Benchmarked on public 10x data. |
 | **[qupath-roi-exporter](https://github.com/osamashiraz/qupath-roi-exporter)** | QuPath command-line tool that exports annotated ROIs from whole-slide OME-TIFF images (H&E, other stains or IF) at chosen magnifications, with outlines and scale bars, for publication figures. |
 | **[mDLC_Spatial_Analysis_2023](https://github.com/osamashiraz/mDLC_Spatial_Analysis_2023)** | Region-level spatial profiling of mixed ductal-lobular breast cancer. *PNAS* 2024, first author. |
-| **[ILC_CellLine_Encyclopedia](https://github.com/osamashiraz/ILC_CellLine_Encyclopedia)** | Multi-omic profiles of lobular breast cancer cell lines, compared with patient tumours. First author. |
+| **[ILC_CellLine_Encyclopedia](https://github.com/osamashiraz/ILC_CellLine_Encyclopedia)** | Multi-omic profiles of lobular breast cancer cell lines, compared with patient tumors. First author. |
 | **[2025_ILC_PDX_Multiomics](https://github.com/osamashiraz/2025_ILC_PDX_Multiomics)** | Credentialing patient-derived xenografts of lobular breast cancer. *Dis Model Mech* 2026. |
 | **[TolerogenicDCpaper_2024](https://github.com/osamashiraz/TolerogenicDCpaper_2024)** | scRNA-seq of human spleens: IDO-1⁺ tolerogenic dendritic cells in pancreatic cancer. *Cancer Lett* 2024. |
 | **[Turkish-BC-Study](https://github.com/osamashiraz/Turkish-BC-Study)** | Targeted sequencing of stage IV breast cancer with MammaSeq. *Clin Breast Cancer* 2021, first author. |
