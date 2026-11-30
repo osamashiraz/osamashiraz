@@ -6,7 +6,7 @@
 
 I analyze single-cell, spatial and genomic data to understand how tumors progress, how they shape the immune microenvironment, and how they respond to therapy. My published work centers on pancreatic and breast cancer. In industry, I worked on disease genetics and target prioritization for immune and metabolic disease.
 
-Senior Bioinformatics Scientist, University of Nebraska Medical Center · PhD, Integrative Systems Biology, University of Pittsburgh · 16 peer-reviewed papers (3 first author, incl. *PNAS*)
+Senior Bioinformatics Scientist, University of Nebraska Medical Center, where I was instrumental in procuring and establishing single-cell and spatial profiling technologies and their downstream workflows · PhD, Integrative Systems Biology, University of Pittsburgh (Peggy Ogden Women's Health Fellowship) · 16 peer-reviewed papers (3 first author, incl. *PNAS*)
 
 I join projects at the design stage (platform and panel, experimental unit, controls, batch layout) and stay through interpretation with bench scientists, physicians and pathologists. I use Claude Code to work faster and treat its output as a draft: released tools are checked against a reference implementation, tested in CI, reviewed before release and archived with Zenodo DOIs.
 
@@ -63,9 +63,9 @@ I join projects at the design stage (platform and panel, experimental unit, cont
 | Project | What it shows |
 |:--|:--|
 | **[pancreas-atlas](https://github.com/osamashiraz/pancreas-atlas)** · [live](https://osamashiraz.github.io/pancreas-atlas/) | Open learning tool from the normal pancreas to PDA: mechanism figures, H&E micrographs and a 3D organ-to-cell model, built with agentic AI pipelines. |
-| **[cnmfgpu](https://github.com/osamashiraz/cnmfgpu)** | Consensus NMF on the GPU (CUDA, Apple silicon or CPU) for gene programs in single-cell and spatial data; outputs match original cNMF. |
-| **[histology_align](https://github.com/osamashiraz/histology_align)** | Aligns H&E and IF images (same or neighboring section) to the DAPI image of a Xenium run, with a QC grade per fit; transforms for Xenium Explorer and QuPath. Benchmarked on public 10x data. |
-| **[qupath-roi-exporter](https://github.com/osamashiraz/qupath-roi-exporter)** | QuPath command-line tool that exports annotated ROIs from whole-slide OME-TIFF images (H&E, other stains or IF) at chosen magnifications, with outlines and scale bars, for publication figures. |
+| **[cnmfgpu](https://github.com/osamashiraz/cnmfgpu)** · [DOI](https://doi.org/10.5281/zenodo.24639129) | Consensus NMF on the GPU (CUDA, Apple silicon or CPU) for gene programs in single-cell and spatial data; outputs match original cNMF. |
+| **[histology_align](https://github.com/osamashiraz/histology_align)** · [DOI](https://doi.org/10.5281/zenodo.24663559) | Aligns H&E and IF images (same or neighboring section) to the DAPI image of a Xenium run, with a QC grade per fit; transforms for Xenium Explorer and QuPath. Benchmarked on public 10x data. |
+| **[qupath-roi-exporter](https://github.com/osamashiraz/qupath-roi-exporter)** · [DOI](https://doi.org/10.5281/zenodo.24663570) | QuPath command-line tool that exports annotated ROIs from whole-slide OME-TIFF images (H&E, other stains or IF) at chosen magnifications, with outlines and scale bars, for publication figures. |
 | **[mDLC_Spatial_Analysis_2023](https://github.com/osamashiraz/mDLC_Spatial_Analysis_2023)** | Region-level spatial profiling of mixed ductal-lobular breast cancer. *PNAS* 2024, first author. |
 | **[ILC_CellLine_Encyclopedia](https://github.com/osamashiraz/ILC_CellLine_Encyclopedia)** | Multi-omic profiles of lobular breast cancer cell lines, compared with patient tumors. First author. |
 | **[2025_ILC_PDX_Multiomics](https://github.com/osamashiraz/2025_ILC_PDX_Multiomics)** | Credentialing patient-derived xenografts of lobular breast cancer. *Dis Model Mech* 2026. |
