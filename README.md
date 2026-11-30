@@ -58,7 +58,7 @@ I work in interdisciplinary teams with experimental scientists, physicians and p
 
 ### Selected repositories
 
-**[Spatial Omics Toolkit](https://osamashiraz.github.io/spatial-omics-toolkit/)**: my open tools for single-cell and spatial omics on one page (cnmfgpu, histology_align, qupath-roi-exporter).
+**[Single-cell and Spatial Omics Toolkit](https://osamashiraz.github.io/single-cell-and-spatial-omics-toolkit/)**: my open tools for single-cell and spatial omics on one page (cnmfgpu, histology_align, qupath-roi-exporter).
 
 | Project | What it shows |
 |:--|:--|
