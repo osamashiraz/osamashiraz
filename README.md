@@ -1,5 +1,3 @@
-<img src="assets/photo.jpg" align="right" width="150" alt="Portrait of Osama Shiraz Shah">
-
 ## Osama Shiraz Shah, PhD
 
 ### Single-cell and spatial multi-omics for tumor biology, immunology and disease
