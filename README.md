@@ -14,7 +14,7 @@ I join projects at the design stage (platform and panel, experimental unit, cont
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Schematic in grey with one blue accent. Disease in patients branches to patient tissue (a tissue section with a lesion) and preclinical models (cell line, organoid, PDX). Both feed multi-omics (DNA, RNA, DNA methylation and protein tracks) and single-cell and spatial analysis (segmented tissue with a niche, an embedding with a rare state). Both lead to precision medicine: response curves split by a candidate biomarker. It shows no data.">
+  <img src="assets/hero-light.svg" width="100%" alt="Schematic in grey with one blue accent. Disease in patients branches to patient tissue (a tissue section with a lesion) and preclinical models (cell line, organoid, PDX). Both feed multi-omics (DNA, DNA methylation, RNA and protein tracks) and single-cell and spatial analysis (segmented tissue with a niche, an embedding with a rare state). Both lead to precision medicine: response curves split by a candidate biomarker. It shows no data.">
 </picture>
 
 ### Research themes
